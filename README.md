@@ -22,6 +22,18 @@ Answer its questions, then start a new session. From there:
 - Type `/find-ideas` once a week.
 - Type `/first-draft` when you pick an idea.
 
+## Already set it up? Get the newest version
+
+Paste this into Claude Code:
+
+```
+Update my build log from https://github.com/ObitoDontMiss/build-log.
+Download the files, read update.md and follow it.
+Show me what's new before you change anything. Leave my log, my ideas and my answers alone.
+```
+
+It shows you what's new and waits for your yes. Your log, your ideas and your answers stay as they are.
+
 ## Use it with Gemini, ChatGPT or Claude chat
 
 1. When you finish a piece of work, paste [browser/log-prompt.md](browser/log-prompt.md) into the same chat. Save the answer in one document.
@@ -32,6 +44,7 @@ Answer its questions, then start a new session. From there:
 | File | What it does |
 |---|---|
 | [setup.md](setup.md) | The steps Claude follows to set everything up |
+| [update.md](update.md) | The steps Claude follows to bring in a newer version |
 | [rule.md](rule.md) | Tells Claude to log finished work without being asked |
 | [skills/log-work](skills/log-work/SKILL.md) | Writes one entry in your log |
 | [skills/find-ideas](skills/find-ideas/SKILL.md) | Finds the ideas in your log |
